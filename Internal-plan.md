@@ -28,3 +28,4 @@
 - GitHub actions
 - GitHub project board
 - PR CI and cross reviews
+- Working on same story + same branch + tasks breakdown
