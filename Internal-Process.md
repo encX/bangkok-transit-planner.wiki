@@ -1,0 +1,2 @@
+- 1 Week sprint.
+- Sprint start/end on Saturday
